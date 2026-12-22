@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressum | OSTpole IMP</title>
+    <meta name="robots" content="noindex, follow">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#020617',
+                        slateCard: '#0f172a',
+                        emeraldAccent: '#10b981',
+                        skyAccent: '#0ea5e9'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #020617; color: #f8fafc; }
+        .glass-card {
+            background: rgba(15, 23, 42, 0.72);
+            border: 1px solid rgba(16, 185, 129, 0.18);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col selection:bg-emeraldAccent selection:text-obsidian">
+
+    <!-- Navigation -->
+    <header class="fixed top-0 w-full z-50 bg-obsidian/85 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-5xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-emeraldAccent flex items-center justify-center font-black text-obsidian text-lg">
+                    O
+                </div>
+                <span class="font-black text-base tracking-tight uppercase text-white">
+                    OSTpole <span class="text-emeraldAccent">IMP</span>
+                </span>
+            </a>
+            <a href="index.html" class="text-xs font-mono uppercase tracking-wider text-slate-300 hover:text-emeraldAccent border border-slate-700 hover:border-emeraldAccent/50 px-4 py-2 rounded-lg transition">
+                ← Zur Startseite
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-32 pb-20 px-6">
+        <div class="max-w-4xl mx-auto glass-card p-8 sm:p-12 rounded-3xl space-y-8">
+            <div class="border-b border-slate-800 pb-6">
+                <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent">Rechtliche Angaben</span>
+                <h1 class="text-3xl sm:text-4xl font-black text-white mt-2">Impressum</h1>
+            </div>
+
+            <section class="space-y-2 text-sm text-slate-300 leading-relaxed">
+                <h2 class="text-lg font-bold text-white">Angaben gemäß § 5 DDG (ehem. TMG)</h2>
+                <p>
+                    <strong class="text-white">OSTpole IMP UG (haftungsbeschränkt)</strong><br>
+                    Schmidstr. 72 <br>
+                    88045 Friedrichshafen (Bodensee)<br>
+                    Deutschland
+                </p>
+            </section>
+
+            <section class="space-y-2 text-sm text-slate-300 leading-relaxed">
+                <h2 class="text-lg font-bold text-white">Vertreten durch</h2>
+                <p>Geschäftsführer: Christof Schzyrba</p>
+            </section>
+
+            <section class="space-y-2 text-sm text-slate-300 leading-relaxed">
+                <h2 class="text-lg font-bold text-white">Kontakt</h2>
+                <p>
+                    E-Mail: <a href="mailto:mail@ostpole.xyz" class="text-emeraldAccent hover:underline font-mono">mail@ostpole.xyz</a><br>
+                    Telefon: +49 176 66844801<br>
+                    Website: <a href="https://ostpole.xyz" class="text-emeraldAccent hover:underline font-mono">https://ostpole.xyz</a>
+                </p>
+            </section>
+
+            <section class="space-y-2 text-sm text-slate-300 leading-relaxed">
+                <h2 class="text-lg font-bold text-white">Registereintrag &amp; Umsatzsteuer-ID</h2>
+                <p>
+                    Eintragung im Handelsregister.<br>
+                    Registergericht: Amtsgericht Ulm<br>
+                    Registernummer: HRB 751954<br>
+                    Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: 79 841 256 328
+                </p>
+            </section>
+
+            <section class="space-y-2 text-sm text-slate-300 leading-relaxed">
+                <h2 class="text-lg font-bold text-white">Redaktionell verantwortlich</h2>
+                <p>
+                    Christof Schzyrba<br>
+                    Schmidstr. 72<br>
+                    88045 Friedrichshafen
+                </p>
+            </section>
+
+            <section class="space-y-2 text-sm text-slate-300 leading-relaxed">
+                <h2 class="text-lg font-bold text-white">Haftung für Inhalte &amp; Links</h2>
+                <p>
+                    Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Für die Inhalte externer verlinkter Seiten (z. B. Partnerportale) sind stets die jeweiligen Anbieter oder Betreiber verantwortlich. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte und Links umgehend entfernen.
+                </p>
+            </section>
+
+            <section class="space-y-2 text-sm text-slate-300 leading-relaxed">
+                <h2 class="text-lg font-bold text-white">Verbraucherstreitbeilegung</h2>
+                <p>
+                    Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 py-8 px-6">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-mono">
+            <span>© 2026 OSTpole IMP UG</span>
+            <div class="flex items-center gap-6">
+                <a href="impressum.html" class="text-emeraldAccent">Impressum</a>
+                <a href="datenschutz.html" class="hover:text-emeraldAccent transition">Datenschutz</a>
+                <a href="agb.html" class="hover:text-emeraldAccent transition">AGB</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
